@@ -78,7 +78,7 @@ def quality(ref: pd.DataFrame, cur: pd.DataFrame) -> list[str]:
         hi = ref[f].max() * 1.5
         out = (cur[f] > hi).mean()
         if out > 0.01:
-            issues.append(f"{f} {out:.0%} above {hi:g}")
+            issues.append(f"{f} {out:.0%} above {hi:.0f}")
     return issues
 
 
